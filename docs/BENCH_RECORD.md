@@ -1,0 +1,3 @@
+# Blank bench evidence form — not authorization
+
+Record ID/date/operator/reviewer, gate and approved scope; redacted revision and display firmware, bootloader/inductor/QRO evidence; adapter/cable/jumper verification and instrument calibration; independent inhibit/route/RF absence; approved load and power envelope; session and raw response trace; command vs observed motor/match status; detector range, measurements, uncertainty; result PASS/FAIL/BLOCKED/NOT RUN; anomalies, corrective action and next approved scope. Keep real records private. Stop for unexpected RF/motion, reset, heat, abnormal detector or interlock behavior. No firmware updates or live RF by coding agent.

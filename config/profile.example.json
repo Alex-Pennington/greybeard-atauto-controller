@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "profile_id": "UNVERIFIED_EXAMPLE",
+  "hardware_verified": false,
+  "physical_control_allowed": false,
+  "device_generation": "legacy 2006 (owner reported)",
+  "firmware_family": "Kessler Engineering (owner reported)",
+  "firmware_version": null,
+  "bootloader_version": null,
+  "inductor_variant": null,
+  "qro_keyline_present": null,
+  "reset_enable_open_verified": false,
+  "serial": {"transport": null, "baud": null, "stop_bits": null, "tuner_address": null, "host_address": null},
+  "native_profile": null,
+  "set_l_allowed": false,
+  "independent_inhibit_verified": false,
+  "rf_absence_verified": false,
+  "approved_tune_power_mw": null,
+  "approved_operating_power_mw": null,
+  "calibration": null,
+  "timings_ms": {"response": null, "observation_max_age": null, "settle": null, "heartbeat_timeout": null},
+  "approved_by": null
+}
